@@ -1,0 +1,20 @@
+[
+  {
+    "name": "top-level object field",
+    "data": "alice,5name,4:d",
+    "path": "/name",
+    "want": "alice,5"
+  },
+  {
+    "name": "nested object array index",
+    "data": "+2+4+6;6scores,6:gdetails,7:r",
+    "path": "/details/scores/1",
+    "want": "+4"
+  },
+  {
+    "name": "escaped route key",
+    "data": "projects,8title,5:h/dashboard/projects,j:Eroutes,6:O",
+    "path": "/routes/~1dashboard~1projects/title",
+    "want": "projects,8"
+  }
+]

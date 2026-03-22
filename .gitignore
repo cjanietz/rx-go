@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Go build artifacts
+bin/
+dist/
+coverage.out
+*.coverprofile
+*.test
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Editor
+.vscode/

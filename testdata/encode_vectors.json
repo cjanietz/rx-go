@@ -1,0 +1,96 @@
+[
+  {
+    "name": "nil",
+    "value": {
+      "kind": "nil"
+    },
+    "want": "'n",
+    "decode": {
+      "kind": "interface"
+    }
+  },
+  {
+    "name": "true",
+    "value": {
+      "kind": "bool",
+      "bool": true
+    },
+    "want": "'t",
+    "decode": {
+      "kind": "bool"
+    }
+  },
+  {
+    "name": "integer",
+    "value": {
+      "kind": "number",
+      "number": 42
+    },
+    "want": "+1k",
+    "decode": {
+      "kind": "int"
+    }
+  },
+  {
+    "name": "float",
+    "value": {
+      "kind": "number",
+      "number": 3.14
+    },
+    "want": "+9Q*3",
+    "decode": {
+      "kind": "float64"
+    }
+  },
+  {
+    "name": "string",
+    "value": {
+      "kind": "string",
+      "string": "hi"
+    },
+    "want": "hi,2",
+    "decode": {
+      "kind": "string"
+    }
+  },
+  {
+    "name": "array",
+    "value": {
+      "kind": "array",
+      "items": [
+        {
+          "kind": "number",
+          "number": 1
+        },
+        {
+          "kind": "number",
+          "number": 2
+        }
+      ]
+    },
+    "want": "+2+4;4",
+    "decode": {
+      "kind": "[]int"
+    }
+  },
+  {
+    "name": "object",
+    "value": {
+      "kind": "object",
+      "pairs": {
+        "a": {
+          "kind": "number",
+          "number": 1
+        },
+        "b": {
+          "kind": "number",
+          "number": 2
+        }
+      }
+    },
+    "want": "+4b,1+2a,1:a",
+    "decode": {
+      "kind": "map[string]int"
+    }
+  }
+]
